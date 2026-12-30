@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Security
+
+- **`ua-parser-js` 2.0.11**: Fixes [CVE-2026-162117](https://github.com/advisories/GHSA-xmcr-vgrj-vxj8), where a crafted user agent could keep the parser's Archos and Naver detection busy for a long time. The minimum version is now 2.0.11, which also covers [CVE-2026-48125](https://github.com/advisories/GHSA-9h5v-pfqq-x599).
+
 ## 0.7.0
 
 Results now follow the standard result format shared by every CoverageMap client (the Android and iOS libraries, the CoverageMap app, and the Core API). Every new field is nullable and `version` stays `1`, so payloads from earlier versions stay valid.
